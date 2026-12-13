@@ -1,0 +1,325 @@
+/* ===========================================================
+   custom.css - satu-satunya file CSS lokal Roti Pagi.
+   Bagian 1: gaya tema Start Bootstrap Creative v7.0.7 (MIT License)
+   Bagian 2: kustomisasi Roti Pagi (warna, font, komponen)
+   Bootstrap 5.2.3 dimuat dari CDN pada index.html.
+   =========================================================== */
+
+/* ===== BAGIAN 1: Tema Creative ===== */
+html {
+  height: 100%;
+  scroll-padding-top: calc(4.5rem - 1px);
+}
+
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.page-section {
+  padding: 8rem 0;
+}
+
+.text-white-75 {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.btn-xl {
+  padding: 1.25rem 2.25rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 10rem;
+}
+
+hr.divider {
+  height: 0.2rem;
+  max-width: 3.25rem;
+  margin: 1.5rem auto;
+  background-color: #f4623a;
+  opacity: 1;
+}
+
+hr.divider-light {
+  background-color: #fff;
+}
+
+#mainNav {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+  transition: background-color 0.2s ease;
+}
+#mainNav .navbar-brand {
+  font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: 700;
+  color: #212529;
+}
+#mainNav .navbar-nav .nav-item .nav-link {
+  color: #6c757d;
+  font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.75rem 0;
+}
+#mainNav .navbar-nav .nav-item .nav-link:hover, #mainNav .navbar-nav .nav-item .nav-link:active {
+  color: #f4623a;
+}
+#mainNav .navbar-nav .nav-item .nav-link.active {
+  color: #f4623a !important;
+}
+@media (min-width: 992px) {
+  #mainNav {
+    box-shadow: none;
+    background-color: transparent;
+  }
+  #mainNav .navbar-brand {
+    color: rgba(255, 255, 255, 0.7);
+  }
+  #mainNav .navbar-brand:hover {
+    color: #fff;
+  }
+  #mainNav .navbar-nav .nav-item .nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    padding: 0 1rem;
+  }
+  #mainNav .navbar-nav .nav-item .nav-link:hover {
+    color: #fff;
+  }
+  #mainNav .navbar-nav .nav-item:last-child .nav-link {
+    padding-right: 0;
+  }
+  #mainNav.navbar-shrink {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    background-color: #fff;
+  }
+  #mainNav.navbar-shrink .navbar-brand {
+    color: #212529;
+  }
+  #mainNav.navbar-shrink .navbar-brand:hover {
+    color: #f4623a;
+  }
+  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link {
+    color: #212529;
+  }
+  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link:hover {
+    color: #f4623a;
+  }
+}
+
+header.masthead {
+  padding-top: 10rem;
+  padding-bottom: calc(10rem - 4.5rem);
+  background: linear-gradient(to bottom, rgba(92, 77, 66, 0.8) 0%, rgba(92, 77, 66, 0.8) 100%), url("../assets/img/bg-masthead.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-size: cover;
+}
+header.masthead h1, header.masthead .h1 {
+  font-size: 2.25rem;
+}
+@media (min-width: 992px) {
+  header.masthead {
+    height: 100vh;
+    min-height: 40rem;
+    padding-top: 4.5rem;
+    padding-bottom: 0;
+  }
+  header.masthead p {
+    font-size: 1.15rem;
+  }
+  header.masthead h1, header.masthead .h1 {
+    font-size: 3rem;
+  }
+}
+@media (min-width: 1200px) {
+  header.masthead h1, header.masthead .h1 {
+    font-size: 3.5rem;
+  }
+}
+
+#portfolio .container-fluid, #portfolio .container-sm, #portfolio .container-md, #portfolio .container-lg, #portfolio .container-xl, #portfolio .container-xxl {
+  max-width: 1920px;
+}
+#portfolio .container-fluid .portfolio-box, #portfolio .container-sm .portfolio-box, #portfolio .container-md .portfolio-box, #portfolio .container-lg .portfolio-box, #portfolio .container-xl .portfolio-box, #portfolio .container-xxl .portfolio-box {
+  position: relative;
+  display: block;
+}
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption, #portfolio .container-sm .portfolio-box .portfolio-box-caption, #portfolio .container-md .portfolio-box .portfolio-box-caption, #portfolio .container-lg .portfolio-box .portfolio-box-caption, #portfolio .container-xl .portfolio-box .portfolio-box-caption, #portfolio .container-xxl .portfolio-box .portfolio-box-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
+  opacity: 0;
+  color: #fff;
+  background: rgba(244, 98, 58, 0.9);
+  transition: opacity 0.25s ease;
+  text-align: center;
+}
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-category, #portfolio .container-sm .portfolio-box .portfolio-box-caption .project-category, #portfolio .container-md .portfolio-box .portfolio-box-caption .project-category, #portfolio .container-lg .portfolio-box .portfolio-box-caption .project-category, #portfolio .container-xl .portfolio-box .portfolio-box-caption .project-category, #portfolio .container-xxl .portfolio-box .portfolio-box-caption .project-category {
+  font-family: "Merriweather Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-name, #portfolio .container-sm .portfolio-box .portfolio-box-caption .project-name, #portfolio .container-md .portfolio-box .portfolio-box-caption .project-name, #portfolio .container-lg .portfolio-box .portfolio-box-caption .project-name, #portfolio .container-xl .portfolio-box .portfolio-box-caption .project-name, #portfolio .container-xxl .portfolio-box .portfolio-box-caption .project-name {
+  font-size: 1.2rem;
+}
+#portfolio .container-fluid .portfolio-box:hover .portfolio-box-caption, #portfolio .container-sm .portfolio-box:hover .portfolio-box-caption, #portfolio .container-md .portfolio-box:hover .portfolio-box-caption, #portfolio .container-lg .portfolio-box:hover .portfolio-box-caption, #portfolio .container-xl .portfolio-box:hover .portfolio-box-caption, #portfolio .container-xxl .portfolio-box:hover .portfolio-box-caption {
+  opacity: 1;
+}
+/* ===== BAGIAN 2: Kustomisasi Roti Pagi ===== */
+/* ==========================================================
+   Kustomisasi Roti Pagi
+   Bagian ini ditulis setelah gaya tema Creative di atas,
+   sehingga aturan di bawah menimpa warna oranye dan font bawaan.
+   ========================================================== */
+
+:root {
+  --rp-primary: #3d9a5c;      
+  --rp-primary-rgb: 61, 154, 92;
+  --rp-dark-rgb: 31, 61, 43;
+  --rp-accent: #a5d86a;       
+  --rp-accent-dark: #8cc24e;
+  --rp-cream: #f1faf2;       
+  --rp-dark: #1f3d2b;         
+
+  /* menimpa variabel warna dan font Bootstrap */
+  --bs-primary: #3d9a5c;
+  --bs-primary-rgb: 61, 154, 92;
+  --bs-link-color: #3d9a5c;
+  --bs-body-font-family: "Nunito", sans-serif;
+  --bs-body-color: #1f3d2b;
+}
+
+html { scroll-behavior: smooth; }
+section[id], div[id] { scroll-margin-top: 70px; }
+
+
+body { font-family: "Nunito", sans-serif; }
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6,
+#mainNav .navbar-brand {
+  font-family: "Fraunces",serif;
+}
+#mainNav .navbar-nav .nav-item .nav-link { font-family: "Nunito", sans-serif; }
+
+/* ---------- Warna utilitas Bootstrap yang bernilai oranye ---------- */
+.bg-primary { background-color: rgba(var(--rp-primary-rgb), var(--bs-bg-opacity, 1)) !important; }
+.text-primary { color: var(--rp-primary) !important; }
+.bg-cream { background-color: var(--rp-cream); }
+hr.divider { background-color: var(--rp-accent); }
+hr.divider-light { background-color: #fff; }
+
+
+.btn-primary {
+  --bs-btn-color: var(--rp-dark);
+  --bs-btn-bg: var(--rp-accent);
+  --bs-btn-border-color: var(--rp-accent);
+  --bs-btn-hover-color: var(--rp-dark);
+  --bs-btn-hover-bg: var(--rp-accent-dark);
+  --bs-btn-hover-border-color: var(--rp-accent-dark);
+  --bs-btn-active-color: var(--rp-dark);
+  --bs-btn-active-bg: var(--rp-accent-dark);
+  --bs-btn-active-border-color: var(--rp-accent-dark);
+  --bs-btn-focus-shadow-rgb: 165, 216, 106;
+  font-weight: 600;
+}
+
+/* ---------- Navbar ---------- */
+.brand-logo { width: 40px; height: 40px; border-radius: 50%; }
+#mainNav .navbar-nav .nav-item .nav-link:hover,
+#mainNav .navbar-nav .nav-item .nav-link:active { color: var(--rp-accent); }
+#mainNav .navbar-nav .nav-item .nav-link.active { color: var(--rp-accent) !important; }
+#mainNav .dropdown-menu { --bs-dropdown-link-active-bg: var(--rp-primary); --bs-dropdown-link-hover-bg: var(--rp-cream); }
+@media (min-width: 992px) {
+  #mainNav.navbar-shrink .navbar-brand { color: var(--rp-primary); }
+  #mainNav.navbar-shrink .navbar-brand:hover { color: var(--rp-accent); }
+  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link:hover { color: var(--rp-accent); }
+  #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link.active { color: var(--rp-primary) !important; }
+}
+
+/* ---------- Jumbotron: foto latar roti + overlay cokelat ---------- */
+/* GANTI LINK FOTO: ubah isi url("...") di bawah dengan link langsung foto latar Anda */
+header.masthead {
+  background: linear-gradient(to bottom, rgba(31, 61, 43, 0.65) 0%, rgba(31, 61, 43, 0.65) 100%), url(https://i.pinimg.com/originals/62/af/dd/62afdd49ab4b2ea03e1c5e9715400d4a.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ---------- Tentang Kami ---------- */
+.map-wrapper { border-radius: 1rem; overflow: hidden; background: #eee; }
+
+/* ---------- Formulir (floating label) ---------- */
+.form-control:focus, .form-select:focus {
+  border-color: var(--rp-accent);
+  box-shadow: 0 0 0 0.25rem rgba(165, 216, 106, 0.25);
+}
+
+/* ---------- Hampers ---------- */
+.card .price {
+  font-family: "Fraunces",serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--rp-primary);
+}
+
+/* ---------- Grid produk: nama & harga SELALU tampil di bagian bawah foto ---------- */
+#portfolio .container-fluid .portfolio-box { overflow: hidden; }
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption {
+  opacity: 1;
+  height: auto;
+  bottom: 0;
+  padding: 1.25rem 0.75rem 0.6rem;
+  justify-content: flex-end;
+  background: linear-gradient(to top, rgba(var(--rp-dark-rgb), 0.85) 0%, rgba(var(--rp-dark-rgb), 0.45) 65%, rgba(var(--rp-dark-rgb), 0) 100%);
+  transition: background 0.25s ease;
+}
+#portfolio .container-fluid .portfolio-box:hover .portfolio-box-caption {
+  background: linear-gradient(to top, rgba(var(--rp-primary-rgb), 0.9) 0%, rgba(var(--rp-primary-rgb), 0.5) 65%, rgba(var(--rp-primary-rgb), 0) 100%);
+}
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-category { font-size: 0.65rem; letter-spacing: 0.08rem; line-height: 1.2; }
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-name { font-family: "Fraunces", serif; font-size: 1.05rem; font-weight: 700; line-height: 1.25; }
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-price {
+  margin-top: 0.1rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--rp-accent);
+}
+
+/* ---------- Footer ---------- */
+.footer-roti { background-color: var(--rp-dark); color: rgba(255, 255, 255, 0.8); }
+.footer-roti h5 { color: var(--rp-accent); }
+.footer-roti a { color: #fff; text-decoration: none; }
+.footer-roti a:hover { color: var(--rp-accent); }
+/* ---------- Menyeragamkan ukuran semua foto produk ---------- */
+#portfolio .container-fluid .portfolio-box {
+  aspect-ratio: 4 / 3;
+  background: #e3f1e7;
+}
+#portfolio .container-fluid .portfolio-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+  display: block;
+}
+/* ---------- Foto hampers: semua berukuran sama (potret 4:5) ---------- */
+#hampers .card-img-top {
+  width: 100%;
+  aspect-ratio: 4 / 5;      
+  object-position: center;
+}
+
+#hampers .card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#hampers .card-body .price { margin-top: auto; }
